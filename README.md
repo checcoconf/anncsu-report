@@ -4,43 +4,43 @@ Ogni numero civico registrato nell'Anagrafe Nazionale dei Numeri Civici e delle 
 
 ### ███████████████░░░░░  **75.6%**
 
-**20.731.065** civici con coordinate su **27.415.954** in archivio · 7.891 comuni · dati ANNCSU al **2026-09-15**
+**20.728.959** civici con coordinate su **27.413.752** in archivio · 7.891 comuni · dati ANNCSU al **2026-11-02**
 
 ## Cosa è cambiato
 
-**+12.749 coordinate** in **529 comuni**, in 20 regioni su 20.
+**-2.106 coordinate** in **666 comuni**, in 20 regioni su 20.
 
 I venticinque comuni più attivi:
 
 | Comune | Provincia | Coordinate aggiunte | Ora è al |
 |---|---|--:|--:|
-| **CRECCHIO** | CHIETI | +2.158 | 100% |
-| **SESTO CAMPANO** | ISERNIA | +2.049 | 72% |
-| **MAGLIANO IN TOSCANA** | GROSSETO | +1.927 | 78% |
-| **BUDOIA** | PORDENONE | +1.166 | 56% |
-| **UDINE** | UDINE | +851 | 100% |
-| **PETRALIA SOPRANA** | PALERMO | +788 | 29% |
-| **OTTONE** | PIACENZA | +740 | 100% |
-| **PASIANO DI PORDENONE** | PORDENONE | +612 | 100% |
-| **OGGIONO** | LECCO | +494 | 100% |
-| **ORBETELLO** | GROSSETO | +431 | 100% |
-| **SAN GIOVANNI IN MARIGNANO** | RIMINI | +424 | 98% |
-| **BRINDISI** | BRINDISI | +422 | 100% |
-| **LATINA** | LATINA | +270 | 100% |
-| **MAZZANO ROMANO** | ROMA | +234 | 100% |
-| **RAPOLLA** | POTENZA | +162 | 6% |
-| **BARREA** | AQUILA | +98 | 18% |
-| **SANT'ELIA A PIANISI** | CAMPOBASSO | +92 | 100% |
-| **VALEGGIO SUL MINCIO** | VERONA | +79 | 100% |
-| **SOVICO** | MONZA E DELLA BRIANZA | +76 | 100% |
-| **VIBO VALENTIA** | VIBO VALENTIA | +74 | 100% |
-| **LA SPEZIA** | LA SPEZIA | +63 | 100% |
-| **FOLLONICA** | GROSSETO | +61 | 100% |
-| **PESCHIERA DEL GARDA** | VERONA | +57 | 100% |
-| **PONTEDERA** | PISA | +54 | 100% |
-| **CLIVIO** | VARESE | +51 | 28% |
+| **SAN SOSTI** | COSENZA | +2.715 | 100% |
+| **CASTRO DEI VOLSCI** | FROSINONE | +2.380 | 100% |
+| **FANO** | PESARO E URBINO | +1.408 | 100% |
+| **MESSINA** | MESSINA | +1.274 | 4% |
+| **SESTO CAMPANO** | ISERNIA | +801 | 100% |
+| **ALTIVOLE** | TREVISO | +663 | 100% |
+| **SAN SIRO** | COMO | +245 | 100% |
+| **CASSOLNOVO** | PAVIA | +208 | 10% |
+| **CALESTANO** | PARMA | +163 | 99% |
+| **ROMA** | ROMA | +160 | 100% |
+| **PETRALIA SOPRANA** | PALERMO | +111 | 30% |
+| **FORLÌ** | FORLI | +106 | 100% |
+| **ALGHERO** | SASSARI | +104 | 100% |
+| **BUDOIA** | PORDENONE | +81 | 61% |
+| **LECCE** | LECCE | +77 | 100% |
+| **TRENTO** | TRENTO | +60 | 100% |
+| **MOIO ALCANTARA** | MESSINA | +60 | 4% |
+| **GAMBASSI TERME** | FIRENZE | +57 | 100% |
+| **MILANO** | MILANO | +56 | 100% |
+| **BORGO VAL DI TARO** | PARMA | +54 | 51% |
+| **REGGIO DI CALABRIA** | REGGIO CALABRIA | +53 | 0% |
+| **CLIVIO** | VARESE | +48 | 36% |
+| **BARREA** | AQUILA | +47 | 22% |
+| **OSSIMO** | BRESCIA | +43 | 100% |
+| **CHIOGGIA** | VENEZIA | +42 | 100% |
 
-Tutti e 529 in **[`report/novita.csv`](report/novita.csv)**, già ordinati dal più attivo. La copia congelata di questo mese è in [`report/storico/2026-09/`](report/storico/2026-09/).
+Tutti e 666 in **[`report/novita.csv`](report/novita.csv)**, già ordinati dal più attivo. La copia congelata di questo mese è in [`report/storico/2026-11/`](report/storico/2026-11/).
 
 ## Le regioni
 
@@ -48,29 +48,29 @@ Clicca una regione per aprire la sua tabella: GitHub la mostra con la casella di
 
 | Regione | Completamento | Civici | Con coordinate | Aggiunte | Comuni mossi | Dati al |
 |---|---|--:|--:|--:|--:|:--:|
-| **[ABRUZZO](report/regioni/abruzzo.csv)** | █████████░ 86.0% | 787.020 | 676.635 | +2.233 | 14 | 2026-09-15 |
-| **[BASILICATA](report/regioni/basilicata.csv)** | ███████░░░ 72.0% | 441.089 | 317.680 | +194 | 3 | 2026-09-15 |
-| **[CALABRIA](report/regioni/calabria.csv)** | ████████░░ 75.7% | 1.405.721 | 1.064.068 | -17 | 8 | 2026-09-15 |
-| **[CAMPANIA](report/regioni/campania.csv)** | ███████░░░ 72.7% | 2.132.350 | 1.550.188 | -288 | 15 | 2026-09-15 |
-| **[EMILIA ROMAGNA](report/regioni/emilia-romagna.csv)** | ██████████ 95.6% | 1.907.894 | 1.824.327 | +1.430 | 73 | 2026-09-15 |
-| **[FRIULI VENEZIA GIULIA](report/regioni/friuli-venezia-giulia.csv)** | ████░░░░░░ 38.5% | 597.609 | 230.043 | +2.642 | 22 | 2026-09-15 |
-| **[LAZIO](report/regioni/lazio.csv)** | █████████░ 86.8% | 1.881.371 | 1.632.479 | +436 | 13 | 2026-09-15 |
-| **[LIGURIA](report/regioni/liguria.csv)** | ███████░░░ 74.1% | 713.530 | 528.512 | -154 | 18 | 2026-09-15 |
-| **[LOMBARDIA](report/regioni/lombardia.csv)** | ███████░░░ 66.0% | 3.136.570 | 2.069.986 | +3.260 | 87 | 2026-09-15 |
-| **[MARCHE](report/regioni/marche.csv)** | ███████░░░ 74.5% | 768.571 | 572.334 | +38 | 15 | 2026-09-15 |
-| **[MOLISE](report/regioni/molise.csv)** | ████████░░ 83.0% | 254.834 | 211.427 | +2.142 | 6 | 2026-09-15 |
-| **[PIEMONTE](report/regioni/piemonte.csv)** | ██████░░░░ 64.8% | 1.707.892 | 1.107.009 | +104 | 65 | 2026-09-15 |
-| **[PUGLIA](report/regioni/puglia.csv)** | ████████░░ 78.2% | 2.306.913 | 1.803.628 | +407 | 19 | 2026-09-15 |
-| **[SARDEGNA](report/regioni/sardegna.csv)** | ███████░░░ 69.9% | 1.156.201 | 808.008 | +55 | 7 | 2026-09-15 |
-| **[SICILIA](report/regioni/sicilia.csv)** | ████████░░ 76.8% | 3.165.306 | 2.432.270 | +190 | 19 | 2026-09-15 |
-| **[TOSCANA](report/regioni/toscana.csv)** | ████████░░ 81.8% | 1.901.458 | 1.555.651 | +2.491 | 36 | 2026-09-15 |
-| **[TRENTINO ALTO ADIGE](report/regioni/trentino-alto-adige.csv)** | ███████░░░ 65.3% | 407.040 | 265.889 | +18 | 20 | 2026-09-15 |
-| **[UMBRIA](report/regioni/umbria.csv)** | ████████░░ 82.2% | 446.928 | 367.199 | +23 | 6 | 2026-09-15 |
-| **[VALLE D'AOSTA](report/regioni/valle-d-aosta.csv)** | ██░░░░░░░░ 20.4% | 94.268 | 19.263 | -34 | 4 | 2026-09-15 |
-| **[VENETO](report/regioni/veneto.csv)** | ████████░░ 76.9% | 2.203.389 | 1.694.469 | +108 | 78 | 2026-09-15 |
-| **ITALIA** | ████████░░ 75.6% | 27.415.954 | 20.731.065 | +12.749 | 529 | 2026-09-15 |
+| **[ABRUZZO](report/regioni/abruzzo.csv)** | █████████░ 86.0% | 787.166 | 676.704 | +69 | 15 | 2026-11-02 |
+| **[BASILICATA](report/regioni/basilicata.csv)** | ███████░░░ 72.0% | 441.152 | 317.725 | +45 | 4 | 2026-11-02 |
+| **[CALABRIA](report/regioni/calabria.csv)** | ████████░░ 75.9% | 1.405.390 | 1.066.271 | +2.203 | 14 | 2026-11-02 |
+| **[CAMPANIA](report/regioni/campania.csv)** | ███████░░░ 72.7% | 2.132.203 | 1.550.036 | -152 | 14 | 2026-11-02 |
+| **[EMILIA ROMAGNA](report/regioni/emilia-romagna.csv)** | ██████████ 95.6% | 1.908.398 | 1.824.805 | +478 | 89 | 2026-11-02 |
+| **[FRIULI VENEZIA GIULIA](report/regioni/friuli-venezia-giulia.csv)** | ████░░░░░░ 38.5% | 597.524 | 230.054 | +11 | 22 | 2026-11-02 |
+| **[LAZIO](report/regioni/lazio.csv)** | █████████░ 86.9% | 1.881.521 | 1.634.953 | +2.474 | 18 | 2026-11-02 |
+| **[LIGURIA](report/regioni/liguria.csv)** | ███████░░░ 74.1% | 713.694 | 528.535 | +23 | 19 | 2026-11-02 |
+| **[LOMBARDIA](report/regioni/lombardia.csv)** | ███████░░░ 66.0% | 3.136.806 | 2.070.077 | +91 | 122 | 2026-11-02 |
+| **[MARCHE](report/regioni/marche.csv)** | ███████░░░ 74.5% | 770.066 | 573.809 | +1.475 | 18 | 2026-11-02 |
+| **[MOLISE](report/regioni/molise.csv)** | ████████░░ 83.3% | 254.852 | 212.229 | +802 | 5 | 2026-11-02 |
+| **[PIEMONTE](report/regioni/piemonte.csv)** | ██████░░░░ 64.8% | 1.708.299 | 1.107.101 | +92 | 85 | 2026-11-02 |
+| **[PUGLIA](report/regioni/puglia.csv)** | ████████░░ 78.2% | 2.305.200 | 1.801.783 | -1.845 | 27 | 2026-11-02 |
+| **[SARDEGNA](report/regioni/sardegna.csv)** | ███████░░░ 69.9% | 1.156.064 | 807.866 | -142 | 8 | 2026-11-02 |
+| **[SICILIA](report/regioni/sicilia.csv)** | ████████░░ 76.8% | 3.156.350 | 2.424.010 | -8.260 | 23 | 2026-11-02 |
+| **[TOSCANA](report/regioni/toscana.csv)** | ████████░░ 81.8% | 1.901.774 | 1.555.861 | +210 | 48 | 2026-11-02 |
+| **[TRENTINO ALTO ADIGE](report/regioni/trentino-alto-adige.csv)** | ███████░░░ 65.3% | 406.716 | 265.479 | -410 | 22 | 2026-11-02 |
+| **[UMBRIA](report/regioni/umbria.csv)** | ████████░░ 81.2% | 452.403 | 367.241 | +42 | 11 | 2026-11-02 |
+| **[VALLE D'AOSTA](report/regioni/valle-d-aosta.csv)** | ██░░░░░░░░ 20.4% | 94.256 | 19.248 | -15 | 2 | 2026-11-02 |
+| **[VENETO](report/regioni/veneto.csv)** | ████████░░ 76.9% | 2.203.918 | 1.695.172 | +703 | 100 | 2026-11-02 |
+| **ITALIA** | ████████░░ 75.6% | 27.413.752 | 20.728.959 | -2.106 | 666 | 2026-11-02 |
 
-Agli estremi: **4.995 comuni** hanno georeferenziato tutto, **2.398** non hanno nemmeno una coordinata.
+Agli estremi: **4.969 comuni** hanno georeferenziato tutto, **2.389** non hanno nemmeno una coordinata.
 
 ## Come trovare quello che ti serve
 
@@ -143,4 +143,4 @@ Il tracciato dell'indirizzario ha già un campo in più rispetto ai diciotto dic
 
 ---
 
-*Report generato in automatico il 2026-09-16. Dati: ANNCSU, Agenzia delle Entrate e Istat, licenza aperta.*
+*Report generato in automatico il 2026-11-05. Dati: ANNCSU, Agenzia delle Entrate e Istat, licenza aperta.*
